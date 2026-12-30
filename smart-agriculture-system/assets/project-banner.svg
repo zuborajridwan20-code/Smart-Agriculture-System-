@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Agriculture System</title>
+  <desc id="desc">A clean green technology banner with abstract field lines and a sensor motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b17"/><stop offset=".55" stop-color="#10372b"/><stop offset="1" stop-color="#07121b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6ee7a0"/><stop offset="1" stop-color="#b7f36b"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#4acb83" stroke-opacity=".18" stroke-width="2">
+    <path d="M650 330 Q780 180 1200 170"/><path d="M700 330 Q830 180 1200 210"/><path d="M750 330 Q880 190 1200 250"/>
+    <path d="M860 330 Q960 130 1100 0"/><path d="M940 330 Q1020 150 1170 0"/>
+  </g>
+  <g transform="translate(930 65)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M78 130V55M78 80C35 80 22 48 25 20c34 0 53 18 53 47M78 100c42 0 59-28 57-57-34 0-57 18-57 48"/>
+    <path d="M20 160H140M35 180H125" stroke-opacity=".65"/>
+    <circle cx="78" cy="145" r="8" fill="#b7f36b" stroke="none"/>
+  </g>
+  <text x="76" y="112" fill="#b7f36b" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="5">EMBEDDED AGRICULTURE PROJECT</text>
+  <text x="72" y="184" fill="#f2fff6" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="800" letter-spacing="1">SMART AGRICULTURE</text>
+  <text x="76" y="232" fill="#f2fff6" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="600" letter-spacing="6">SYSTEM</text>
+  <rect x="76" y="263" width="255" height="4" rx="2" fill="url(#accent)"/>
+  <text x="350" y="272" fill="#b7cfc2" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="2">MONITOR · AUTOMATE · CONSERVE</text>
+</svg>

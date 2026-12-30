@@ -1,0 +1,16 @@
+Item,Quantity,Pin / Rail,Notes
+Arduino Uno,1,Main Controller,Reads sensors, drives LCD & relay
+ESP-12F Board (NodeMCU-style),1,Breadboard VIN,Wi-Fi telemetry module
+Solderless Breadboard,1,5V Rail,Hosts ESP-12F & voltage divider
+5V 2A External Power Adapter,1,Breadboard 5V +,Powers logic & ESP-12F VIN
+12V DC External Power Adapter,1,Relay COM,Isolated power for 12V pump
+12V DC Water Pump,1,Relay NO / GND,Irrigation pump
+1-Channel 5V Relay Module,1,D7,Verify active-HIGH or active-LOW
+16x2 LCD with I2C Backpack,1,A4 (SDA) / A5 (SCL),Status display
+DHT11 Sensor,1,D2,Temperature & humidity
+Soil Moisture Sensor,1,A0,Analog moisture reading
+FC-37 Rain Sensor Module + Pad,1,A1,Rain detection
+Resistor 1k ohm,1,D10 -> RX,Voltage divider top
+Resistor 2k ohm,1,RX -> GND,Voltage divider bottom
+Jumper Wires,1 set,Signal & GND,Male-to-male / male-to-female
+Micro-USB Cable,1,USB,Programming & serial monitor
